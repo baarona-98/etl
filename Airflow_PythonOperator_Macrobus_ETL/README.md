@@ -148,10 +148,12 @@ Utile pour vérifier qu'un pipeline s'est bien déroulé (sentinelles incluses) 
 
 ### Tests de qualité des données
 
-Le fichier `macrobus_quality_checks.sql` contient les requêtes de vérification à exécuter **manuellement** après chargement (via `psql` ou pgAdmin) :
+Le fichier `macrobus_quality_checks.sql` contient les requêtes de vérification à exécuter **manuellement** après chargement (via `psql` ou pgAdmin)
+
+Pour l'exécuter :
 
 ```bash
-docker compose exec postgres psql -U airflow -d macrobus_db < Macrobus_ETL/macrobus_quality_checks.sql
+docker compose exec -T postgres psql -U airflow -d macrobus_db < Macrobus_ETL/macrobus_quality_checks.sql
 ```
 
 ### Analyses SQL avancées
@@ -164,7 +166,7 @@ Le fichier `macrobus_scripts.sql` contient les requêtes analytiques :
 Pour l'exécuter :
 
 ```bash
-docker compose exec postgres psql -U airflow -d macrobus_db < Macrobus_ETL/macrobus_scripts.sql
+docker compose exec -T postgres psql -U airflow -d macrobus_db < Macrobus_ETL/macrobus_scripts.sql
 ```
 
 ## 🚀 Lancer le projet

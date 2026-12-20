@@ -129,10 +129,12 @@ Utile pour vérifier qu'un pipeline s'est bien déroulé (sentinelles incluses) 
 
 ### Tests de qualité des données
 
-Le fichier `retail_sales_quality_checks.sql` contient les requêtes de vérification à exécuter **manuellement** après chargement (via `psql` ou pgAdmin) :
+Le fichier `retail_sales_quality_checks.sql` contient les requêtes de vérification à exécuter **manuellement** après chargement (via `psql` ou pgAdmin)
+
+Pour l'exécuter :
 
 ```bash
-docker compose exec postgres psql -U airflow -d retail_sales_db < Retail_Sales_ETL/retail_sales_quality_checks.sql
+docker compose exec -T postgres psql -U airflow -d retail_sales_db < Retail_Sales_ETL/retail_sales_quality_checks.sql
 ```
 
 ### Analyses SQL
@@ -145,7 +147,7 @@ Le fichier `retail_sales_scripts.sql` contient quatre requêtes analytiques :
 Pour l'exécuter :
 
 ```bash
-docker compose exec postgres psql -U airflow -d retail_sales_db < Retail_Sales_ETL/retail_sales_scripts.sql
+docker compose exec -T postgres psql -U airflow -d retail_sales_db < Retail_Sales_ETL/retail_sales_scripts.sql
 ```
 
 ## 🚀 Lancer le projet

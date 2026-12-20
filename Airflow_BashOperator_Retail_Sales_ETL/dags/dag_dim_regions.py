@@ -12,7 +12,7 @@ with DAG(
     dag_id="dim_regions_pipeline",
     description="ETL dim_regions : python dim_regions.py",
     start_date=datetime(2026, 12, 20),
-    schedule="0 21 * * *",
+    schedule="@daily",
     catchup=False,
     max_active_runs=1,
     default_args={

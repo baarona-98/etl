@@ -41,7 +41,7 @@ with DAG(
     dag_id="dim_offices_pipeline",
     description="ETL dim_offices : extract (Excel) -> transform -> load (PostgreSQL)",
     start_date=datetime(2026, 12, 20),
-    schedule="0 21 * * *",
+    schedule="@daily",
     catchup=False,
     max_active_runs=1,
     default_args={
