@@ -254,7 +254,8 @@ Airflow_PythonOperator_Macrobus_ETL/
 ├── docker-compose.yaml            # PostgreSQL, pgAdmin (optionnel), Airflow
 ├── .env                           # Secrets Docker Compose / Airflow (non versionné)
 ├── Dockerfile                     # Image custom (installe les dépendances) 
-├── requirements.txt               # Dépendances python supplémentaires           
+├── requirements.txt               # Dépendances python supplémentaires 
+├── schema_snowflake.png           # Diagramme du schéma en flocon          
 │
 ├── dags/                          # DAGs Airflow (un par table)
 │   ├── dag_dim_offices.py
@@ -276,7 +277,6 @@ Airflow_PythonOperator_Macrobus_ETL/
     ├── macrobus_scripts.sql            # Requêtes analytiques (GROUPING SETS, ROLLUP, CUBE)
     ├── macrobus_quality_checks.sql     # Tests de qualité (volumes, sentinelles, doublons, intégrité)
     ├── ORDERS.xlsx                     # Fichier source
-    ├── schema_snowflake.png            # Diagramme du schéma en flocon
     ├── .env                            # Accès PostgreSQL des scripts (non versionné)
     ├── tmp/                            # (Généré) fichiers intermédiaires entre les phases
     └── *_log.txt                       # (Généré) un journal par table

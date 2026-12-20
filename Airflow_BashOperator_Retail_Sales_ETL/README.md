@@ -234,6 +234,7 @@ Airflow_BashOperator_Retail_Sales_ETL/
 ├── .env                           # Secrets Docker Compose / Airflow (non versionné)
 ├── Dockerfile                     # Image custom (installe les dépendances) 
 ├── requirements.txt               # Dépendances python supplémentaires
+├── schema_star.png                # Diagramme du schéma en étoile
 │
 ├── dags/                          # DAGs Airflow (un par table)
 │   ├── dag_dim_customers.py
@@ -251,7 +252,6 @@ Airflow_BashOperator_Retail_Sales_ETL/
     ├── retail_sales_scripts.sql           # Requêtes analytiques
     ├── retail_sales_quality_checks.sql    # Tests de qualité (volumes, sentinelles, doublons, intégrité)
     ├── retail_sales_dataset.csv           # Fichier source
-    ├── schema_star.png                    # Diagramme du schéma en étoile
     ├── .env                               # Accès PostgreSQL des scripts (non versionné)
     ├── tmp/                               # (Généré) fichiers intermédiaires entre les phases
     └── *_log.txt                          # (Généré) un journal par table
