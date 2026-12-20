@@ -43,7 +43,7 @@ def load(transformed_path):
 with DAG(
     dag_id="dim_employees_pipeline",
     description="ETL dim_employees : extract (Excel) -> transform -> load (PostgreSQL)",
-    start_date=datetime(2026, 12, 15),
+    start_date=datetime(2026, 12, 20),
     schedule=[offices_asset],
     catchup=False,
     max_active_runs=1,

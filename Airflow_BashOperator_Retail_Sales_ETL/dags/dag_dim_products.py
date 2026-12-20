@@ -11,8 +11,8 @@ products_asset = Asset("dim_products_ready")
 with DAG(
     dag_id="dim_products_pipeline",
     description="ETL dim_products : python dim_products.py",
-    start_date=datetime(2026, 12, 15),
-    schedule="@daily",
+    start_date=datetime(2026, 12, 20),
+    schedule="0 21 * * *",
     catchup=False,
     max_active_runs=1,
     default_args={

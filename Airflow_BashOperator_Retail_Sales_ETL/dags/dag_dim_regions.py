@@ -11,8 +11,8 @@ regions_asset = Asset("dim_regions_ready")
 with DAG(
     dag_id="dim_regions_pipeline",
     description="ETL dim_regions : python dim_regions.py",
-    start_date=datetime(2026, 12, 15),
-    schedule="@daily",
+    start_date=datetime(2026, 12, 20),
+    schedule="0 21 * * *",
     catchup=False,
     max_active_runs=1,
     default_args={

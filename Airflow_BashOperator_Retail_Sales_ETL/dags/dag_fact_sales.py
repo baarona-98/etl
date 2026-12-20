@@ -13,7 +13,7 @@ regions_asset = Asset("dim_regions_ready")
 with DAG(
     dag_id="fact_sales_pipeline",
     description="ETL fact_sales : python fact_sales.py",
-    start_date=datetime(2026, 12, 15),
+    start_date=datetime(2026, 12, 20),
     schedule=[customers_asset, products_asset, regions_asset],
     catchup=False,
     max_active_runs=1,
