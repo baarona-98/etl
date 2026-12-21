@@ -13,7 +13,7 @@ with DAG(
     dag_id="dim_customers_pipeline",
     description="ETL dim_customers : python dim_customers.py",
     start_date=datetime(2026, 12, 20),
-    schedule="daily",
+    schedule="@daily",
     catchup=False,
     max_active_runs=1,
     default_args={
